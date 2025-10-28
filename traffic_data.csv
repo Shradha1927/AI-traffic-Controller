@@ -1,0 +1,18 @@
+timestamp,location,vehicles,direction,avg_speed,accidents
+9/11/2025 8:00,Gurgaon,120,North,35,0
+9/11/2025 8:00,janak puri,95,South,40,0
+9/11/2025 8:00,Gurgaon,60,East,25,1
+9/11/2025 8:00,dwarka,60,West,30,0
+9/11/2025 8:00,dwarka,70,West,20,2
+9/11/2025 8:00,Gurgaon,200,North,28,0
+9/11/2025 8:00,Gurgaon,150,South,22,3
+9/11/2025 8:00,Gurgaon,100,East,27,0
+9/11/2025 8:00,dwarka,130,West,32,0
+9/12/2025 8:00,Gurgaon,150,North,55,0
+9/13/2025 8:00,janak puri,110,South,43,0
+9/14/2025 8:00,janak puri,80,East,22,0
+9/15/2025 8:00,Gurgaon,95,West,67,2
+9/16/2025 8:00,dwarka,230,North,21,0
+9/17/2025 8:00,Gurgaon,160,South,24,0
+9/18/2025 8:00,janak puri,120,East,60,0
+9/19/2025 8:00,dwarka,140,North,24,1
